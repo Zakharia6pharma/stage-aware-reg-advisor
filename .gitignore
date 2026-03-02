@@ -1,0 +1,46 @@
+# .gitignore
+# GTM & Evidence Acceleration Engine (MDR/Swissmedic)
+
+# Secrets — NEVER commit
+.env
+
+# Temporary workbench — always ephemeral
+.tmp/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+logs/
+
+# Vector DB local index (large binary files)
+*.faiss
+*.pkl

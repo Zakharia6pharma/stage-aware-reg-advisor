@@ -1,0 +1,16 @@
+# requirements.txt
+# GTM & Evidence Acceleration Engine — Stage-Aware Regulatory Advisor
+# Install: pip install -r requirements.txt
+
+# LLM & Embeddings
+google-genai>=0.8.0
+
+# Vector Database
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+
+# PDF Processing (Phase 3 — ingest_documents.py)
+pypdf>=4.0.0
+
+# Utilities
+python-dotenv>=1.0.0
